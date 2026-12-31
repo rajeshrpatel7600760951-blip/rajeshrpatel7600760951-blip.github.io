@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.rajeshrpatel7600760951_blip.twa",
+      "sha256_cert_fingerprints": [
+        "1A:00:46:E0:78:14:31:EF:DD:7D:E3:1B:45:DA:FC:88:02:48:B4:65:B7:9A:F0:95:E6:AC:53:07:8F:E6:8E:85",
+        "44:3D:CD:8B:DC:D4:F2:4A:6B:93:DA:BA:7F:8C:3E:B0:BB:91:5E:25:3F:90:A3:42:D0:BE:C9:6B:B3:EA:55:1C",
+        "2E:22:7E:FE:9C:46:95:5B:AB:D3:54:69:E0:AB:E4:55:A5:09:CD:30:A7:9A:EB:88:78:FA:43:B1:17:E3:B9:47"
+      ]
+    }
+  }
+]
